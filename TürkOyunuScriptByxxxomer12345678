@@ -1,0 +1,227 @@
+-- Rayfield GUI'yi yükle
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield', true))()
+
+-- GUI oluştur
+local Window = Rayfield:CreateWindow({
+Name = "Türk Sohbet oyunu Script By xxxomer12345678 🎗️",
+LoadingTitle = "Yükleniyor...",
+LoadingSubtitle = "xxxomer123456786҈҈҈҉҉҉҉҈҈҈҈҈҉҉҉҉҈҈҈҉҉҉҈҈҈҉҉҉҈҈҈҈҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҉҈҈҈҈҈҈҈...",
+ConfigurationSaving = {
+Enabled = true,
+FolderName = nil,
+FileName = "TürkSohbetConfig"
+},
+Discord = {
+Enabled = false,
+Invite = "",
+RememberJoins = true
+},
+KeySystem = false
+})
+
+-- Sekmeleri oluştur
+local OyuncuTab = Window:CreateTab("OYUNCU", nil)
+local KavgaTab = Window:CreateTab("KAVGALARDA İŞİNE YARAR", nil)
+local ToolTab = Window:CreateTab("TOOL", nil)
+
+-- Buton eklenmedi, sadece sekmeler mevcut
+
+-- "KAVGALARDA İŞİNE YARAR" sekmesine butonlar ekle
+-- 1. AUTO KÜFÜR
+KavgaTab:CreateButton({
+    Name = "AUTO KÜFÜR",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/4Aasdk1m"))()
+    end
+})
+
+-- 2. BİRİ SİZE BANG YAPARSA ÖLDÜRME
+KavgaTab:CreateButton({
+    Name = "BİRİ SİZE BANG YAPARSA ÖLDÜRME",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Anti-Bang-Script-39958"))()
+    end
+})-- "TOOL" sekmesine butonlar ekle
+
+-- 1. TOOL DUPER
+ToolTab:CreateButton({
+    Name = "TOOL DUPER",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-tool-duper-35364"))()
+    end
+})
+
+-- 2. Tool Şekillendirme
+ToolTab:CreateButton({
+    Name = "Tool Şekillendirme",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Fencing-ToolDraw-19442"))()
+    end
+})
+
+-- 3. Boombox Bypass (menülü)
+ToolTab:CreateButton({
+    Name = "Boombox Bypass",
+    Callback = function()
+        -- Menü yazısı
+        local Message = ToolTab:CreateParagraph({
+            Title = "Boombox Bypass",
+            Content = "Bu menü auto şarkı açar\nBoombox eline alın!"
+        })
+
+        -- 3 saniye sonra yazıyı sil ve butonları ekle
+        task.delay(3, function()
+            Message:Set({Title = "", Content = ""})
+
+            ToolTab:CreateButton({
+                Name = "Nasheed",
+                Callback = function()
+                    local args = {
+                        [1] = "PlaySong",
+                        [2] = 247893371
+                    }
+                    game:GetService("Players").LocalPlayer.Character.BoomBox2.Remote:FireServer(unpack(args))
+                end
+            })
+
+            ToolTab:CreateButton({
+                Name = "Oyunda gizli şarkı",
+                Callback = function()
+                    local args = {
+                        [1] = "PlaySong",
+                        [2] = 114025231120460
+                    }
+                    game:GetService("Players").LocalPlayer.Character.BoomBox2.Remote:FireServer(unpack(args))
+                end
+            })
+
+            ToolTab:CreateButton({
+                Name = "gizli şarkı 2",
+                Callback = function()
+                    local args = {
+                        [1] = "PlaySong",
+                        [2] = 101533158922276
+                    }
+                    game:GetService("Players").LocalPlayer.Character.BoomBox2.Remote:FireServer(unpack(args))
+                end
+            })
+        end)
+    end
+})
+
+-- 4. Boombox gui 1.0
+ToolTab:CreateButton({
+    Name = "Boombox gui 1.0",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Free-BoomboxRadio!-Boombox-gui-48221"))()
+    end
+})
+
+-- 5. Kendi yaptığım Duper Script (taslak)
+ToolTab:CreateButton({
+    Name = "Kendi yaptığım Duper Script",
+    Callback = function()
+        -- Bu kısımda tarif ettiğin sistem çok kapsamlı:
+        -- 1. Karakteri belirli bir yere ışınla
+        -- 2. Altına blok koy
+        -- 3. Tool'ları at
+        -- 4. 12 tool olduğunda reset at ve toolları topla
+        -- 5. Spawn noktasına geri dön
+
+        -- Bu kadar detaylı özel sistem için oyunun mekaniklerine göre
+        -- özel koordinatlar, block placement API’si ve inventory yönetimi
+        -- gerekiyor. Bu kısmı istersen birlikte adım adım geliştirebiliriz.
+        Rayfield:Notify({
+            Title = "Duper Script",
+            Content = "Özel dupe script için adım adım geliştirme gerekiyor!",
+            Duration = 6.5
+        })
+    end-- "OYUNCU" sekmesine butonlar ekle
+
+-- 1. Char me 1️⃣
+OyuncuTab:CreateButton({
+    Name = "Char me 1️⃣",
+    Callback = function()
+        local args = {
+            [1] = ";char me Ardilla13344"
+        }
+        game:GetService("ReplicatedStorage").HDAdminClient.Signals.RequestCommand:InvokeServer(unpack(args))
+    end
+})
+
+-- 2. Char me 2️⃣
+OyuncuTab:CreateButton({
+    Name = "Char me 2️⃣",
+    Callback = function()
+        local args = {
+            [1] = ";char me ChicoWazaaaa"
+        }
+        game:GetService("ReplicatedStorage").HDAdminClient.Signals.RequestCommand:InvokeServer(unpack(args))
+    end
+})
+
+-- 3. Gizli Char menü (sürükleyici gui)
+OyuncuTab:CreateButton({
+    Name = "Gizli Char menü",
+    Callback = function()
+        local ScreenGui = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"))
+        local Frame = Instance.new("Frame", ScreenGui)
+        Frame.Size = UDim2.new(0, 300, 0, 150)
+        Frame.Position = UDim2.new(0.5, -150, 0.5, -75)
+        Frame.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+        Frame.Active = true
+        Frame.Draggable = true
+
+        local TextBox = Instance.new("TextBox", Frame)
+        TextBox.Size = UDim2.new(0, 280, 0, 50)
+        TextBox.Position = UDim2.new(0, 10, 0, 10)
+        TextBox.PlaceholderText = "KRALL yazın"
+        TextBox.Text = ""
+
+        local Button = Instance.new("TextButton", Frame)
+        Button.Size = UDim2.new(0, 280, 0, 50)
+        Button.Position = UDim2.new(0, 10, 0, 70)
+        Button.Text = "ÇALIŞTIR"
+        Button.BackgroundColor3 = Color3.fromRGB(100, 100, 100)
+
+        Button.MouseButton1Click:Connect(function()
+            local args = {
+                [1] = ";char me " .. TextBox.Text
+            }
+            game:GetService("ReplicatedStorage").HDAdminClient.Signals.RequestCommand:InvokeServer(unpack(args))
+        end)
+    end
+})
+
+-- 4. Kefo paşa wandara şarkısı söyle
+OyuncuTab:CreateButton({
+    Name = "Kefo paşa wandara şarkısı söyle",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Turk-kefo-pasa-sarki-48370"))()
+    end
+})
+
+-- 5. .d
+OyuncuTab:CreateButton({
+    Name = ".d",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Fe-Omniman-49493"))()
+    end
+})
+
+-- 6. Troll Script
+OyuncuTab:CreateButton({
+    Name = "Troll Script",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Fe-Trolling-Player-Gui-48632"))()
+    end
+})
+
+-- 7. araba olma fe
+OyuncuTab:CreateButton({
+    Name = "araba olma fe",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-FE-SILLY-CAR-V1-48227"))()
+    end
+})
+})
